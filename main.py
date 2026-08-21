@@ -5,7 +5,7 @@ from fastapi.templating import Jinja2Templates
 import aiofiles
 import os
 
-app = FastAPI(title="NMIXX Video Hub")
+app = FastAPI(title="NMIXX Video Hub ohh")
 
 # 建立必要的資料夾
 os.makedirs("uploads", exist_ok=True)
