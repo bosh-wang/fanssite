@@ -2,10 +2,10 @@ name: Test, Build, and Push to GHCR
 
 on:
   push:
-    branches: [ "main, develop" ]
+    branches: [ "main", "develop" ]
     tags: [ 'v*.*.*' ]
   pull_request:
-    branches: [ "main, develop" ]
+    branches: [ "main", "develop" ]
 
 env:
   REGISTRY: ghcr.io
